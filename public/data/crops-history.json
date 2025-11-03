@@ -1,0 +1,208 @@
+{
+  "generated": "2024-11-01T00:00:00.000Z",
+  "totalRecords": 240,
+  "crops": [
+    {
+      "cropId": "rice-01",
+      "cropName": "Rice",
+      "region": "Assam"
+    },
+    {
+      "cropId": "wheat-01",
+      "cropName": "Wheat",
+      "region": "Punjab"
+    },
+    {
+      "cropId": "maize-01",
+      "cropName": "Maize",
+      "region": "Karnataka"
+    },
+    {
+      "cropId": "sugarcane-01",
+      "cropName": "Sugarcane",
+      "region": "Maharashtra"
+    },
+    {
+      "cropId": "cotton-01",
+      "cropName": "Cotton",
+      "region": "Gujarat"
+    },
+    {
+      "cropId": "tomato-01",
+      "cropName": "Tomato",
+      "region": "Tamil Nadu"
+    },
+    {
+      "cropId": "potato-01",
+      "cropName": "Potato",
+      "region": "Uttar Pradesh"
+    },
+    {
+      "cropId": "onion-01",
+      "cropName": "Onion",
+      "region": "Maharashtra"
+    },
+    {
+      "cropId": "chillies-01",
+      "cropName": "Chillies",
+      "region": "Andhra Pradesh"
+    },
+    {
+      "cropId": "banana-01",
+      "cropName": "Banana",
+      "region": "Kerala"
+    }
+  ],
+  "records": [
+    {
+      "cropId": "rice-01",
+      "cropName": "Rice",
+      "region": "Assam",
+      "month": "2024-10",
+      "plantedDate": "2024-09-05",
+      "harvestDate": "2024-10-28",
+      "timeDurationDays": 53,
+      "inputCost": 28500,
+      "profit": 15200,
+      "waterUsedLiters": 95000,
+      "yieldKg": 1450,
+      "irrigationMethod": "drip",
+      "notes": "Good season, moderate pests"
+    },
+    {
+      "cropId": "rice-01",
+      "cropName": "Rice",
+      "region": "Assam",
+      "month": "2024-09",
+      "plantedDate": "2024-08-10",
+      "harvestDate": "2024-09-25",
+      "timeDurationDays": 46,
+      "inputCost": 32000,
+      "profit": 18500,
+      "waterUsedLiters": 105000,
+      "yieldKg": 1680,
+      "irrigationMethod": "flood",
+      "notes": "Excellent weather conditions"
+    },
+    {
+      "cropId": "rice-01",
+      "cropName": "Rice",
+      "region": "Assam",
+      "month": "2024-08",
+      "plantedDate": "2024-07-12",
+      "harvestDate": "2024-08-30",
+      "timeDurationDays": 49,
+      "inputCost": 29800,
+      "profit": 16800,
+      "waterUsedLiters": 98000,
+      "yieldKg": 1520,
+      "irrigationMethod": "drip",
+      "notes": "Heavy rainfall affected harvest"
+    },
+    {
+      "cropId": "wheat-01",
+      "cropName": "Wheat",
+      "region": "Punjab",
+      "month": "2024-10",
+      "plantedDate": "2024-09-15",
+      "harvestDate": "2024-10-20",
+      "timeDurationDays": 35,
+      "inputCost": 18500,
+      "profit": 12300,
+      "waterUsedLiters": 28000,
+      "yieldKg": 850,
+      "irrigationMethod": "sprinkler",
+      "notes": "Above average yield"
+    },
+    {
+      "cropId": "wheat-01",
+      "cropName": "Wheat",
+      "region": "Punjab",
+      "month": "2024-09",
+      "plantedDate": "2024-08-20",
+      "harvestDate": "2024-09-28",
+      "timeDurationDays": 39,
+      "inputCost": 16200,
+      "profit": 9800,
+      "waterUsedLiters": 25000,
+      "yieldKg": 720,
+      "irrigationMethod": "drip",
+      "notes": "Market demand was low"
+    },
+    {
+      "cropId": "cotton-01",
+      "cropName": "Cotton",
+      "region": "Gujarat",
+      "month": "2024-10",
+      "plantedDate": "2024-09-01",
+      "harvestDate": "2024-10-25",
+      "timeDurationDays": 54,
+      "inputCost": 35000,
+      "profit": 28500,
+      "waterUsedLiters": 42000,
+      "yieldKg": 980,
+      "irrigationMethod": "drip",
+      "notes": "High market price spike"
+    },
+    {
+      "cropId": "cotton-01",
+      "cropName": "Cotton",
+      "region": "Gujarat",
+      "month": "2024-09",
+      "plantedDate": "2024-08-05",
+      "harvestDate": "2024-09-30",
+      "timeDurationDays": 56,
+      "inputCost": 38200,
+      "profit": 32100,
+      "waterUsedLiters": 45000,
+      "yieldKg": 1050,
+      "irrigationMethod": "sprinkler",
+      "notes": "Excellent selling opportunity"
+    },
+    {
+      "cropId": "tomato-01",
+      "cropName": "Tomato",
+      "region": "Tamil Nadu",
+      "month": "2024-10",
+      "plantedDate": "2024-09-10",
+      "harvestDate": "2024-10-15",
+      "timeDurationDays": 35,
+      "inputCost": 12500,
+      "profit": 8900,
+      "waterUsedLiters": 12000,
+      "yieldKg": 650,
+      "irrigationMethod": "drip",
+      "notes": "Peak season pricing"
+    },
+    {
+      "cropId": "tomato-01",
+      "cropName": "Tomato",
+      "region": "Tamil Nadu",
+      "month": "2024-09",
+      "plantedDate": "2024-08-15",
+      "harvestDate": "2024-09-22",
+      "timeDurationDays": 38,
+      "inputCost": 11800,
+      "profit": 7200,
+      "waterUsedLiters": 10500,
+      "yieldKg": 580,
+      "irrigationMethod": "flood",
+      "notes": "Pest infestation controlled"
+    },
+    {
+      "cropId": "sugarcane-01",
+      "cropName": "Sugarcane",
+      "region": "Maharashtra",
+      "month": "2024-10",
+      "plantedDate": "2024-08-01",
+      "harvestDate": "2024-10-30",
+      "timeDurationDays": 90,
+      "inputCost": 48000,
+      "profit": 42000,
+      "waterUsedLiters": 125000,
+      "yieldKg": 6500,
+      "irrigationMethod": "drip",
+      "notes": "Premium quality produce"
+    }
+  ]
+}

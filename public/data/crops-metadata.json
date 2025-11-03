@@ -1,0 +1,84 @@
+{
+  "crops": [
+    {
+      "cropId": "rice-01",
+      "cropName": "Rice",
+      "region": "Assam",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Cereal",
+      "season": "Kharif"
+    },
+    {
+      "cropId": "wheat-01",
+      "cropName": "Wheat",
+      "region": "Punjab",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Cereal",
+      "season": "Rabi"
+    },
+    {
+      "cropId": "maize-01",
+      "cropName": "Maize",
+      "region": "Karnataka",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Cereal",
+      "season": "Kharif"
+    },
+    {
+      "cropId": "sugarcane-01",
+      "cropName": "Sugarcane",
+      "region": "Maharashtra",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Cash Crop",
+      "season": "Year-round"
+    },
+    {
+      "cropId": "cotton-01",
+      "cropName": "Cotton",
+      "region": "Gujarat",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Cash Crop",
+      "season": "Kharif"
+    },
+    {
+      "cropId": "tomato-01",
+      "cropName": "Tomato",
+      "region": "Tamil Nadu",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Vegetable",
+      "season": "Rabi"
+    },
+    {
+      "cropId": "potato-01",
+      "cropName": "Potato",
+      "region": "Uttar Pradesh",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Vegetable",
+      "season": "Rabi"
+    },
+    {
+      "cropId": "onion-01",
+      "cropName": "Onion",
+      "region": "Maharashtra",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Vegetable",
+      "season": "Rabi"
+    },
+    {
+      "cropId": "chillies-01",
+      "cropName": "Chillies",
+      "region": "Andhra Pradesh",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Spice",
+      "season": "Kharif"
+    },
+    {
+      "cropId": "banana-01",
+      "cropName": "Banana",
+      "region": "Kerala",
+      "image": "/placeholder.svg?height=200&width=300",
+      "category": "Fruit",
+      "season": "Year-round"
+    }
+  ]
+}
